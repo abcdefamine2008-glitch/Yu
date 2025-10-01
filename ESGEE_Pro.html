@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESGEE - المدرسة العليا للهندسة الكهربائية والطاقة وهران</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Tahoma", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #e0f7fa, #80deea);
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url("https://esgee-oran.dz/assets/images/slide-1.jpg") center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+      position: relative;
+    }
+    header img {
+      width: 120px;
+      margin-bottom: 15px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      background: #fff;
+    }
+    header h1 { font-size: 2.5em; margin: 5px 0; text-shadow: 2px 2px 4px #000; }
+    header p { font-size: 1.2em; text-shadow: 1px 1px 2px #000; }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #004080;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #fff;
+      padding: 15px 20px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+    nav a:hover { background: #0066cc; }
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    h2 { color: #004080; margin-bottom: 30px; text-align: center; }
+    .branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+    .card {
+      background: rgba(255,255,255,0.9);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover { transform: translateY(-10px); box-shadow: 0 12px 20px rgba(0,0,0,0.3); }
+    ul { list-style: none; padding: 0; margin: 0; }
+    ul li { padding: 8px 0; border-bottom: 1px solid #eee; display: flex; align-items: center; }
+    ul li i { margin-left: 10px; color: #004080; }
+    footer {
+      background: #004080;
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    footer a { color: #ffcc00; text-decoration: none; margin: 0 10px; }
+    footer a i { margin-left: 5px; }
+    .social-icons a { font-size: 1.5em; margin: 0 10px; color: #fff; transition: 0.3s; }
+    .social-icons a:hover { color: #ffcc00; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://i.ibb.co/jkf6RmWS/Screenshot-20250928-145335-Chrome.jpg" alt="شعار ESGEE">
+    <h1>ESGEE Oran</h1>
+    <p>المدرسة العليا للهندسة الكهربائية والطاقة - وهران</p>
+  </header>
+
+  <nav>
+    <a href="#about"><i class="fa fa-info-circle"></i> من نحن</a>
+    <a href="#branches"><i class="fa fa-building"></i> الفروع</a>
+    <a href="#contact"><i class="fa fa-envelope"></i> اتصل بنا</a>
+  </nav>
+
+  <section id="about">
+    <h2>من نحن</h2>
+    <p style="text-align:center; font-size:1.1em;">
+      المدرسة العليا للهندسة الكهربائية والطاقة (ESGEE) مؤسسة عمومية ذات طابع علمي وتقني تقع في ولاية وهران بالجزائر. 
+      تهدف إلى تكوين مهندسين أكفاء في مجالات الهندسة الكهربائية والطاقة لتلبية احتياجات السوق الوطنية والدولية.
+    </p>
+  </section>
+
+  <section id="branches">
+    <h2>الفروع والمجموعات</h2>
+    <div class="branches">
+      <div class="card">
+        <h3>الفرع A</h3>
+        <ul>
+          <li><i class="fa fa-circle-dot"></i> Groupe 1</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 2</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 3</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 4</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 5</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 6</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>الفرع B</h3>
+        <ul>
+          <li><i class="fa fa-circle-dot"></i> Groupe 1</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 2</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 3</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 4</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 5</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 6</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>الفرع S</h3>
+        <ul>
+          <li><i class="fa fa-circle-dot"></i> Groupe 1</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 2</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 3</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 4</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 5</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 6</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>الفرع T</h3>
+        <ul>
+          <li><i class="fa fa-circle-dot"></i> Groupe 1</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 2</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 3</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 4</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 5</li>
+          <li><i class="fa fa-circle-dot"></i> Groupe 6</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>اتصل بنا</h2>
+    <p style="text-align:center; font-size:1.1em;">
+      <strong>العنوان:</strong> وهران، الجزائر<br>
+      <strong>الهاتف:</strong> 0558548935<br>
+      <strong>Telegram:</strong> <a href="https://t.me/+0558548935" target="_blank">اضغط هنا للتواصل</a><br>
+      <strong>الموقع الرسمي:</strong> 
+      <a href="https://esgee-oran.dz" target="_blank">esgee-oran.dz</a>
+    </p>
+    <div class="social-icons" style="text-align:center; margin-top:15px;">
+      <a href="https://t.me/+0558548935" target="_blank"><i class="fab fa-telegram"></i></a>
+      <a href="tel:0558548935"><i class="fa fa-phone"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 ESGEE Oran - جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
